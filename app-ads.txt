@@ -1,4 +1,1 @@
-# StreamTavi app-ads.txt
-# Placeholder: replace the line below with the AdMob publisher line once available.
-# Format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-9282701305953097, DIRECT, f08c47fec0942fa0
